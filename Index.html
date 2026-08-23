@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featherbx.lol — Free TikTok Pro Coupons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --surface: #12121a;
+            --surface-hover: #1a1a25;
+            --border: #232330;
+            --text: #e8e8f0;
+            --text-muted: #8888a0;
+            --accent: #7c3aed;
+            --accent-light: #a78bfa;
+            --accent-glow: rgba(124, 58, 237, 0.3);
+            --tiktok-pink: #ff0050;
+            --tiktok-cyan: #00f2ea;
+            --success: #22c55e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Animated background particles */
+        .bg-particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: var(--accent-light);
+            border-radius: 50%;
+            opacity: 0.15;
+            animation: float-particle 15s infinite ease-in-out;
+        }
+
+        @keyframes float-particle {
+            0%, 100% { transform: translateY(0) translateX(0); opacity: 0.1; }
+            25% { transform: translateY(-100px) translateX(50px); opacity: 0.25; }
+            50% { transform: translateY(-50px) translateX(-30px); opacity: 0.15; }
+            75% { transform: translateY(-150px) translateX(20px); opacity: 0.2; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header / Nav */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 60px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+        }
+
+        .brand-logo {
+            width: 44px;
+            height: 44px;
+            position: relative;
+        }
+
+        .brand-logo svg {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 0 12px var(--accent-glow));
+        }
+
+        .brand-text {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text);
+            letter-spacing: -0.5px;
+        }
+
+        .brand-text span {
+            color: var(--accent-light);
+        }
+
+        .nav-badge {
+            background: linear-gradient(135deg, var(--accent), #4c1d95);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(167, 139, 250, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 40px 0 60px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(124, 58, 237, 0.1);
+            border: 1px solid rgba(124, 58, 237, 0.3);
+            color: var(--accent-light);
+            padding: 8px 20px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--success);
+            animation: pulse-dot 2s infinite;
+        }
+
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.3); }
+        }
+
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff 0%, var(--accent-light) 50%, var(--tiktok-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 0.8s ease 0.1s both;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 560px;
+            margin: 0 auto 40px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* CTA Button */
+        .cta-wrapper {
+            animation: fadeInUp 0.8s ease 0.3s both;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, var(--accent), #5b21b6);
+            color: white;
+            text-decoration: none;
+            padding: 18px 48px;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: 1px solid rgba(167, 139, 250, 0.4);
+            box-shadow: 0 0 40px var(--accent-glow), 0 4px 20px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 60px var(--accent-glow), 0 8px 30px rgba(0,0,0,0.4);
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+            transition: left 0.5s;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        .cta-sub {
+            margin-top: 16px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .cta-sub span {
+            color: var(--success);
+            font-weight: 500;
+        }
+
+        /* Cards */
+        .section {
+            margin: 60px 0;
+        }
+
+        .section-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            font-size: 1rem;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent), var(--tiktok-cyan));
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .card:hover {
+            background: var(--surface-hover);
+            border-color: rgba(124, 58, 237, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--accent), #4c1d95);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px var(--accent-glow);
+        }
+
+        .card h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--accent), #4c1d95);
+            border-radius: 10px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 12px var(--accent-glow);
+        }
+
+        /* FAQ */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(124, 58, 237, 0.3);
+        }
+
+        .faq-question {
+            padding: 24px 28px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: color 0.2s;
+        }
+
+        .faq-question:hover {
+            color: var(--accent-light);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 1.4rem;
+            color: var(--accent-light);
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-question::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 28px;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 28px 24px;
+        }
+
+        .highlight {
+            color: var(--accent-light);
+            font-weight: 600;
+        }
+
+        .highlight-green {
+            color: var(--success);
+            font-weight: 600;
+        }
+
+        /* Stats bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            margin: 40px 0;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #fff, var(--accent-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-top: 4px;
+        }
+
+        .stat-divider {
+            width: 1px;
+            background: var(--border);
+        }
+
+        /* Footer CTA */
+        .footer-cta {
+            text-align: center;
+            padding: 60px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 60px;
+        }
+
+        .footer-cta h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .footer-cta p {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand svg {
+            width: 24px;
+            height: 24px;
+            opacity: 0.6;
+        }
+
+        .footer-brand span {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+            .stats-bar {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .stat-divider {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .card {
+                padding: 24px;
+            }
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Particles -->
+    <div class="bg-particles" id="particles"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <a href="#" class="brand">
+                <div class="brand-logo">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Feather design -->
+                        <defs>
+                            <linearGradient id="featherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Main feather shaft -->
+                        <path d="M50 95 C50 95 48 85 50 75 C52 60 55 45 60 30 C65 15 70 8 75 5" 
+                              stroke="url(#featherGrad)" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#glow)"/>
+                        <!-- Feather barbs left -->
+                        <path d="M50 75 Q35 65 25 55 M52 60 Q38 50 28 40 M55 45 Q42 35 32 25 M58 30 Q46 20 38 12" 
+                              stroke="url(#featherGrad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.9"/>
+                        <!-- Feather barbs right -->
+                        <path d="M50 75 Q65 68 78 58 M52 60 Q68 52 80 42 M55 45 Q70 38 82 28 M58 30 Q72 22 78 15" 
+                              stroke="url(#featherGrad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.9"/>
+                        <!-- Small detail lines -->
+                        <path d="M45 70 Q40 68 38 65 M48 55 Q43 53 40 50 M50 40 Q45 38 42 35" 
+                              stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+                        <path d="M55 70 Q60 68 62 65 M52 55 Q57 53 60 50 M50 40 Q55 38 58 35" 
+                              stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+                        <!-- Circle background -->
+                        <circle cx="50" cy="50" r="45" stroke="url(#featherGrad)" stroke-width="0.5" fill="none" opacity="0.2"/>
+                    </svg>
+                </div>
+                <div class="brand-text">Feather<span>bx</span>.lol</div>
+            </a>
+            <div class="nav-badge">FREE COUPONS</div>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-badge">TikTok Pro Method Active</div>
+            <h1>Unlock Free TikTok Pro Coupons</h1>
+            <p>Join thousands using the Featherbx method to claim exclusive TikTok rewards. One link. Unlimited invites. Zero cost.</p>
+            <div class="cta-wrapper">
+                <a href="https://lite.tiktok.com/t/ZP9B1KQAg77rB-cRH9a/" class="cta-button" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                    </svg>
+                    Claim My Free Coupon
+                </a>
+                <p class="cta-sub"><span>✓</span> Works on iOS & Android &nbsp;·&nbsp; <span>✓</span> No payment required</p>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <div class="stats-bar reveal">
+            <div class="stat">
+                <div class="stat-value">$100+</div>
+                <div class="stat-label">Max Coupon Value</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <div class="stat-value">∞</div>
+                <div class="stat-label">Uses Per Link</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <div class="stat-value">24h</div>
+                <div class="stat-label">Claim Window</div>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <section class="section reveal">
+            <h2 class="section-title">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2" stroke-linecap="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                How the Featherbx Method Works
+            </h2>
+            <p class="section-subtitle">Three simple steps to unlock your TikTok Pro coupons.</p>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="step-number">1</div>
+                    <h3>Click the Magic Link</h3>
+                    <p>Tap the button above to open TikTok's official referral portal. This verifies your entry into the rewards program.</p>
+                </div>
+                <div class="card">
+                    <div class="step-number">2</div>
+                    <h3>Download & Verify</h3>
+                    <p>Install TikTok or TikTok Lite fresh (new users get the highest rewards). Complete the quick onboarding.</p>
+                </div>
+                <div class="card">
+                    <div class="step-number">3</div>
+                    <h3>Collect Rewards</h3>
+                    <p>Watch videos, complete daily tasks, and watch your coupon balance grow. Cash out or spend in-app.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why It Works -->
+        <section class="section reveal">
+            <h2 class="section-title">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2" stroke-linecap="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+                Why This Method Works
+            </h2>
+            <p class="section-subtitle">Understanding the mechanics behind TikTok's official referral ecosystem.</p>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-icon">🔗</div>
+                    <h3>One Link, Infinite Reach</h3>
+                    <p>Your referral link isn't single-use. TikTok designed it to be shared infinitely — every new signup through your link counts as a unique referral.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>New User Bonuses</h3>
+                    <p>TikTok pays aggressively for user acquisition. Fresh installs trigger the highest reward tiers — up to $100+ in coupons per successful chain.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Stackable Rewards</h3>
+                    <p>Most campaigns offer escalating bonuses: 1 invite = $5, 5 invites = $25, 10+ invites = $100+. The more you share, the more you earn.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>100% Official</h3>
+                    <p>This isn't a hack or exploit. It's TikTok's own TikTok Rewards / TikTok Lite referral program. No third-party apps. No risk.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section reveal">
+            <h2 class="section-title">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2" stroke-linecap="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                </svg>
+                Frequently Asked Questions
+            </h2>
+            <p class="section-subtitle">Everything you need to know before claiming.</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">Can multiple people use the same link?</div>
+                    <div class="faq-answer">
+                        <span class="highlight">Absolutely yes.</span> That's exactly how referral links are designed. One link can be shared with unlimited friends, family, or followers. Every new user who signs up through your link counts as a separate, unique referral. There is no cap on how many people can use it.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do I need to pay anything?</div>
+                    <div class="faq-answer">
+                        <span class="highlight-green">Zero cost.</span> The entire process is free. TikTok pays <em>you</em> in coupons and credits for bringing new users to their platform. If anyone asks for payment, it's a scam — the real TikTok referral program is 100% free.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do I need to be a new TikTok user?</div>
+                    <div class="faq-answer">
+                        For the <span class="highlight">highest rewards</span>, yes — the referred person should be a new user who hasn't installed TikTok before. However, some regional campaigns also reward you for re-engaging dormant users. Check your in-app "Activity" or "Rewards" page for current offers.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How much can I realistically earn?</div>
+                    <div class="faq-answer">
+                        Earnings vary by country and active promotions. Based on TikTok's official referral tiers, successful referrers can earn <span class="highlight">$100+ in shop coupons</span> or ad credits. Rewards auto-credit to your TikTok account balance and can be used for in-app purchases, TikTok Shop, or withdrawn depending on your region.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Why didn't my coupon appear?</div>
+                    <div class="faq-answer">
+                        Most common issues: the user already had TikTok installed, the referral wasn't completed within <span class="highlight">24 hours</span> of download, the promotion isn't active in your region, or the invitee didn't enter the referral code. Make sure your friends use your link <em>before</em> installing the app.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pro Tips -->
+        <section class="section reveal">
+            <h2 class="section-title">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-light)" stroke-width="2" stroke-linecap="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                Featherbx Pro Tips
+            </h2>
+            <p class="section-subtitle">Maximize your coupon earnings with these strategies.</p>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>Share on Every Platform</h3>
+                    <p>Post your link on WhatsApp status, Instagram stories, Twitter/X, Discord servers, and Snapchat. The wider the net, the more new users you'll catch.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⏰</div>
+                    <h3>Strike While It's Hot</h3>
+                    <p>TikTok referral campaigns rotate. When a high-value campaign is live, push hard. Rewards can drop to lower tiers when campaigns end.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👥</div>
+                    <h3>Target the Right People</h3>
+                    <p>Focus on people who've never had TikTok — older relatives, friends who use Instagram Reels instead, or people with new phones. New installs = max payout.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Complete Daily Tasks</h3>
+                    <p>Don't just invite — watch videos, go live, and check in daily. TikTok often layers bonus rewards on top of referrals for active users.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer CTA -->
+        <div class="footer-cta reveal">
+            <h2>Ready to Claim Yours?</h2>
+            <p>Join the Featherbx community and start stacking TikTok Pro coupons today.</p>
+            <a href="https://lite.tiktok.com/t/ZP9B1KQAg77rB-cRH9a/" class="cta-button" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+                Get My Free Coupon
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-brand">
+                <svg viewBox="0 0 100 100" fill="none">
+                    <path d="M50 95 C50 95 48 85 50 75 C52 60 55 45 60 30 C65 15 70 8 75 5" 
+                          stroke="#8888a0" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <path d="M50 75 Q35 65 25 55 M52 60 Q38 50 28 40 M55 45 Q42 35 32 25" 
+                          stroke="#8888a0" stroke-width="2" stroke-linecap="round" fill="none"/>
+                    <path d="M50 75 Q65 68 78 58 M52 60 Q68 52 80 42 M55 45 Q70 38 82 28" 
+                          stroke="#8888a0" stroke-width="2" stroke-linecap="round" fill="none"/>
+                </svg>
+                <span>Featherbx.lol</span>
+            </div>
+            <p>This site promotes TikTok's official referral program. Rewards, availability, and terms are set by TikTok and vary by region.<br>
+            Not affiliated with TikTok Inc. Earnings are not guaranteed. Always review TikTok's official Terms of Service.</p>
+            <p style="margin-top: 12px; opacity: 0.5;">© 2026 Featherbx.lol — Fly higher.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Generate background particles
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 30; i++) {
+            const p = document.createElement('div');
+            p.className = 'particle';
+            p.style.left = Math.random() * 100 + '%';
+            p.style.top = Math.random() * 100 + '%';
+            p.style.animationDelay = Math.random() * 15 + 's';
+            p.style.animationDuration = (10 + Math.random() * 20) + 's';
+            particlesContainer.appendChild(p);
+        }
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        // Scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
